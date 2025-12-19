@@ -1,0 +1,103 @@
+# =========================
+# HIGH INTEREST
+# =========================
+
+Thanks for reaching out. This looks interesting and aligns with what we are exploring. Can we schedule a call sometime this week?
+
+We liked your proposal and would love to see a quick demo. Please share your availability.
+
+This sounds promising. Let’s discuss this further over a meeting.
+
+We are interested in exploring this opportunity. Please let us know the next steps.
+
+Your pitch makes sense for our current roadmap. Happy to connect and discuss in detail.
+
+
+# =========================
+# WARM LEAD
+# =========================
+
+Thanks for the email. Could you share more details about pricing and implementation?
+
+This looks useful. Please send across a deck or some additional information.
+
+We might be interested. Can you explain how this integrates with existing systems?
+
+Thanks for reaching out. Please share more information and use cases.
+
+Interesting concept. Would like to understand the cost structure better.
+
+
+# =========================
+# COLD NEUTRAL
+# =========================
+
+Thanks for reaching out. We will review this internally and get back to you.
+
+Received. We’ll take a look and revert.
+
+Noted. Will check with the team.
+
+Thanks for the information.
+
+We have received your email.
+
+
+# =========================
+# SOFT REJECTION
+# =========================
+
+Thanks for reaching out. At the moment, this is not a priority for us. Maybe later this quarter.
+
+We appreciate the proposal, but we are currently focused on other initiatives.
+
+This looks interesting, but the timing is not right for us now.
+
+Thanks for the follow-up. We may revisit this in the future.
+
+Currently, we don’t have the bandwidth to take this forward.
+
+
+# =========================
+# HARD REJECTION
+# =========================
+
+Not interested. Please do not follow up.
+
+Thanks, but this is not relevant to us.
+
+We are not looking for such solutions. Kindly remove us from your mailing list.
+
+No thanks. Please unsubscribe us.
+
+This is not something we want to pursue.
+
+
+# =========================
+# AUTO RESPONSE
+# =========================
+
+Thank you for your message. I am currently out of the office and will respond upon return.
+
+This is an automated response confirming receipt of your email.
+
+I am on leave until next week. This mailbox is not being monitored.
+
+Your email has been received. This is an automatic acknowledgement.
+
+I am currently unavailable. Please contact support for urgent matters.
+
+
+# =========================
+# EDGE CASES
+# =========================
+
+No.
+
+Okay, thanks.
+
+Maybe.
+
+Let’s see.
+
+Interesting.
